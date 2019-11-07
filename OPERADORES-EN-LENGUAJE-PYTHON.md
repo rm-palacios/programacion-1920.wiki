@@ -37,6 +37,8 @@ Los operadores de asignación en python son utilizados para asignarle valor a la
 
 ![OPERADORES DE ASIGNACION](https://raw.githubusercontent.com/rm-palacios/programacion-1920/master/OASIGNA.jpg)
 
+![TABLA EJEMPLO](https://raw.githubusercontent.com/rm-palacios/programacion-1920/master/EJEMPLOOA.jpg)
+
 
 # BIBLIOGRAFÍA
 * https://www.fing.edu.uy/inco/cursos/fpr/wiki/index.php/Operadores_en_Python
